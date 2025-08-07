@@ -1,9 +1,21 @@
 ﻿<Application x:Class="StoryScraper.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:StoryScraper"
-             StartupUri="MainWindow.xaml">
+             xmlns:vm="clr-namespace:StoryScraper.ViewModels"
+             xmlns:views="clr-namespace:StoryScraper.Views"
+             Startup="Application_Startup">
     <Application.Resources>
-         
+        <DataTemplate DataType="{x:Type vm:StoryScraperViewModel}">
+            <views:StoryScraperView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:AudioRenamerViewModel}">
+            <views:AudioRenamerView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:View1ViewModel}">
+            <views:View1 />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:View2ViewModel}">
+            <views:View2 />
+        </DataTemplate>
     </Application.Resources>
 </Application>
