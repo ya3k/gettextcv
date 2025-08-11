@@ -11,6 +11,9 @@
         <DataTemplate DataType="{x:Type vm:AudioRenamerViewModel}">
             <views:AudioRenamerView />
         </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:ChapterConcatenatorViewModel}">
+            <views:ChapterConcatenatorView />
+        </DataTemplate>
         <DataTemplate DataType="{x:Type vm:View1ViewModel}">
             <views:View1 />
         </DataTemplate>

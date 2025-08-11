@@ -23,9 +23,11 @@ namespace StoryScraper
             var services = new ServiceCollection();
             services.AddSingleton<IStoryScraperService, StoryScraperService>();
             services.AddSingleton<IAudioRenamerService, AudioRenamerService>();
+            services.AddSingleton<IChapterConcatenatorService, ChapterConcatenatorService>();
 
             services.AddSingleton<StoryScraperViewModel>();
             services.AddSingleton<AudioRenamerViewModel>();
+            services.AddSingleton<ChapterConcatenatorViewModel>();
             services.AddSingleton<View1ViewModel>();
             services.AddSingleton<View2ViewModel>();
             services.AddSingleton<MainWindowViewModel>();

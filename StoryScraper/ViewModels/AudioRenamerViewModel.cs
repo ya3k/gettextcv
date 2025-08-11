@@ -11,7 +11,7 @@ namespace StoryScraper.ViewModels
     public class AudioRenamerViewModel : TemplateViewModel<IAudioRenamerService>
     {
         private string _filePaths = string.Empty;
-        private string _namePrefix = "J2TEAM-TTS-Chapter";
+        private string _namePrefix = "Chapter";
         private int _startIndex = 1;
 
         public AudioRenamerViewModel(IAudioRenamerService service) : base(service)

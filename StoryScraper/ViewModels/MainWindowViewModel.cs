@@ -40,12 +40,13 @@ namespace StoryScraper.ViewModels
             }
         }
 
-        public MainWindowViewModel(StoryScraperViewModel storyScraperViewModel, View1ViewModel view1ViewModel, View2ViewModel view2ViewModel, AudioRenamerViewModel audioRenamerViewModel)
+        public MainWindowViewModel(StoryScraperViewModel storyScraperViewModel, View1ViewModel view1ViewModel, View2ViewModel view2ViewModel, AudioRenamerViewModel audioRenamerViewModel, ChapterConcatenatorViewModel chapterConcatenatorViewModel)
         {
             NavigationItems = new ObservableCollection<NavigationItem>
             {
                 new NavigationItem("Story Scraper", storyScraperViewModel),
                 new NavigationItem("Audio Renamer", audioRenamerViewModel),
+                new NavigationItem("Chapter Concatenator", chapterConcatenatorViewModel),
                 new NavigationItem("View 1", view1ViewModel),
                 new NavigationItem("View 2", view2ViewModel)
             };
